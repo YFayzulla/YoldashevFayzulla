@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 545">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#304567"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#132c45"/><stop offset="1" stop-color="#101426"/></linearGradient>
+  </defs>
+  <rect width="900" height="545" fill="url(#bg)"/>
+  <rect width="900" height="545" fill="url(#grid)"/>
+  <path stroke="#6ae9ff" stroke-width="3" fill="none" d="M240 260H660M320 250l10 10-10 10M580 250l10 10-10 10M450 350v65" stroke-dasharray="8 4"/>
+  <g fill="#101d32" stroke="#456084" stroke-width="2">
+    <rect x="74" y="170" width="180" height="180" rx="28"/>
+    <rect x="360" y="170" width="180" height="180" rx="28"/>
+    <rect x="646" y="170" width="180" height="180" rx="28"/>
+    <rect x="314" y="415" width="272" height="60" rx="18"/>
+  </g>
+  <path fill="#47be94" d="M113 213h24l27 47 27-47h24l-51 87z"/>
+  <path fill="#748fb3" d="M137 213h17l10 18 10-18h17l-27 47z"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#e3efff">
+    <text x="450" y="105" font-size="36">Dashboard architecture</text>
+    <text x="450" y="272" font-size="48" fill="#6ae9ff">{ }</text>
+    <text x="736" y="270" font-size="38" fill="#ffbd58">AWS</text>
+    <g font-size="23"><text x="164" y="326">Vue.js</text><text x="450" y="326">REST API</text><text x="736" y="326">Cloud</text><text x="450" y="453">GitHub Actions</text></g>
+  </g>
+</svg>
